@@ -1,0 +1,100 @@
+catalog_version,code,type,parent_code,name,display_order
+1,I01,income,,Trabajo,1
+1,I01.01,income,I01,Salario,1
+1,I01.02,income,I01,Horas extras,2
+1,I01.03,income,I01,Comisiones,3
+1,I01.04,income,I01,Bonificaciones,4
+1,I01.05,income,I01,Primas,5
+1,I01.06,income,I01,Cesantías,6
+1,I02,income,,Negocios,2
+1,I02.01,income,I02,Ventas,1
+1,I02.02,income,I02,Servicios profesionales,2
+1,I02.03,income,I02,Trabajo independiente,3
+1,I02.04,income,I02,Emprendimiento,4
+1,I03,income,,Inversiones,3
+1,I03.01,income,I03,Intereses,1
+1,I03.02,income,I03,Dividendos,2
+1,I03.03,income,I03,Rendimientos financieros,3
+1,I03.04,income,I03,Arrendamientos,4
+1,I04,income,,Ayudas económicas,4
+1,I04.01,income,I04,Apoyo familiar,1
+1,I04.02,income,I04,Subsidios,2
+1,I04.03,income,I04,Becas,3
+1,I04.04,income,I04,Regalos,4
+1,I05,income,,Otros ingresos,5
+1,I05.01,income,I05,Reembolsos,1
+1,I05.02,income,I05,Premios,2
+1,I05.03,income,I05,Ingresos extraordinarios,3
+1,E01,expense,,Alimentación,1
+1,E01.01,expense,E01,Mercado,1
+1,E01.02,expense,E01,Restaurantes,2
+1,E01.03,expense,E01,Comidas rápidas,3
+1,E01.04,expense,E01,Cafeterías,4
+1,E01.05,expense,E01,Domicilios,5
+1,E02,expense,,Vivienda,2
+1,E02.01,expense,E02,Arriendo,1
+1,E02.02,expense,E02,Administración,2
+1,E02.03,expense,E02,Mantenimiento,3
+1,E02.04,expense,E02,Muebles,4
+1,E03,expense,,Servicios públicos,3
+1,E03.01,expense,E03,Energía,1
+1,E03.02,expense,E03,Agua,2
+1,E03.03,expense,E03,Gas,3
+1,E03.04,expense,E03,Internet,4
+1,E03.05,expense,E03,Telefonía,5
+1,E04,expense,,Transporte,4
+1,E04.01,expense,E04,Combustible,1
+1,E04.02,expense,E04,Transporte público,2
+1,E04.03,expense,E04,Parqueaderos,3
+1,E04.04,expense,E04,Peajes,4
+1,E04.05,expense,E04,Mantenimiento vehicular,5
+1,E04.06,expense,E04,SOAT,6
+1,E05,expense,,Educación,5
+1,E05.01,expense,E05,Matrícula,1
+1,E05.02,expense,E05,Cursos,2
+1,E05.03,expense,E05,Libros,3
+1,E05.04,expense,E05,Material académico,4
+1,E05.05,expense,E05,Certificaciones,5
+1,E06,expense,,Salud,6
+1,E06.01,expense,E06,Medicamentos,1
+1,E06.02,expense,E06,Consultas médicas,2
+1,E06.03,expense,E06,Odontología,3
+1,E06.04,expense,E06,Seguros médicos,4
+1,E07,expense,,Deporte y bienestar,7
+1,E07.01,expense,E07,Gimnasio,1
+1,E07.02,expense,E07,Suplementos,2
+1,E07.03,expense,E07,Equipamiento deportivo,3
+1,E08,expense,,Compras personales,8
+1,E08.01,expense,E08,Ropa,1
+1,E08.02,expense,E08,Calzado,2
+1,E08.03,expense,E08,Higiene personal,3
+1,E08.04,expense,E08,Accesorios,4
+1,E09,expense,,Tecnología,9
+1,E09.01,expense,E09,Computadores,1
+1,E09.02,expense,E09,Celulares,2
+1,E09.03,expense,E09,Software,3
+1,E09.04,expense,E09,Suscripciones tecnológicas,4
+1,E10,expense,,Entretenimiento,10
+1,E10.01,expense,E10,Videojuegos,1
+1,E10.02,expense,E10,Cine,2
+1,E10.03,expense,E10,Streaming,3
+1,E10.04,expense,E10,Eventos,4
+1,E10.05,expense,E10,Salidas,5
+1,E11,expense,,Obligaciones financieras,11
+1,E11.01,expense,E11,Intereses de créditos,1
+1,E11.02,expense,E11,Comisiones bancarias,2
+1,E11.03,expense,E11,Seguros,3
+1,E11.04,expense,E11,Impuestos,4
+1,E12,expense,,Familia y hogar,12
+1,E12.01,expense,E12,Mascotas,1
+1,E12.02,expense,E12,Regalos,2
+1,E12.03,expense,E12,Ayuda familiar,3
+1,E12.04,expense,E12,Artículos del hogar,4
+1,E13,expense,,Viajes,13
+1,E13.01,expense,E13,Alojamiento,1
+1,E13.02,expense,E13,Tiquetes,2
+1,E13.03,expense,E13,Turismo,3
+1,E14,expense,,Otros gastos,14
+1,E14.01,expense,E14,Imprevistos,1
+1,E14.02,expense,E14,Donaciones,2
+1,E14.03,expense,E14,Gastos diversos,3

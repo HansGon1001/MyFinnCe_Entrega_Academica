@@ -1,0 +1,37 @@
+[
+  {
+    "version": "Web_v0.1.0",
+    "revision_origen": "3a02e130e91e7ec6f1f070952c843526e55ebeee",
+    "archivos": 113,
+    "archivos_saneados": [
+      ".env.example",
+      "backend/config/database_guard.py",
+      "backend/tests/security/test_postgresql_adapter.py",
+      "tests/e2e/check-concurrent-catalog-audit.sql"
+    ]
+  },
+  {
+    "version": "PWA_v0.2.0",
+    "revision_origen": "a6851cd51b3c0e7588a10ff0081c7b9b43b6383a",
+    "archivos": 120,
+    "archivos_saneados": [
+      ".env.example",
+      "backend/config/database_guard.py",
+      "backend/tests/security/test_postgresql_adapter.py",
+      "tests/e2e/check-concurrent-catalog-audit.sql"
+    ]
+  },
+  {
+    "version": "MVP_Azure",
+    "revision_origen": "07057f8d974e0ffc7e121b8ef87d3d151cb8c01c",
+    "archivos": 158,
+    "archivos_saneados": [
+      ".env.example",
+      "backend/config/azure_database.py",
+      "backend/config/database_guard.py",
+      "backend/tests/security/test_azure_database.py",
+      "backend/tests/security/test_postgresql_adapter.py",
+      "tests/e2e/check-concurrent-catalog-audit.sql"
+    ]
+  }
+]

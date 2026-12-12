@@ -1,0 +1,62 @@
+# Python y Django
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+*.sqlite3
+*.sqlite3-journal
+/staticfiles/
+/backend/staticfiles/
+/media/
+/backend/media/
+
+# Node.js, React, Vite y PWA
+node_modules/
+dist/
+.vite/
+/frontend/public/sw.js
+/frontend/public/sw.js.map
+/frontend/public/workbox-*.js
+/frontend/public/workbox-*.js.map
+
+# Pruebas y cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+playwright-report/
+test-results/
+**/playwright/.auth/
+blob-report/
+trace.zip
+/storage-state*.json
+/tests/**/storage-state*.json
+
+# Entorno, secretos y volcados
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+.npmrc
+.pgpass
+pgpass.conf
+*.pem
+*.key
+*.p12
+*.pfx
+*.dump
+*.sql.gz
+*.bak
+
+# Temporales y configuración local
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
